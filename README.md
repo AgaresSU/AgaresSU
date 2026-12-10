@@ -51,3 +51,10 @@
     <img src="https://img.shields.io/badge/GITHUB-AgaresSU-17191D?style=for-the-badge&logo=github&logoColor=A04048&labelColor=050505" alt="GitHub badge" />
   </a>
 </p>
+
+
+## Проекты
+
+- [Программы и инструменты — Agares-Apps](https://github.com/Agares-Apps)
+- [Собственные сайты и веб-сервисы — Agares-Websites](https://github.com/Agares-Websites)
+- [Клиентские сайты — ArcWorks-sites](https://github.com/ArcWorks-sites)
